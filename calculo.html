@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superficies</title>
+</head>
+<body>
+    <h1>Práctica 1: Cálculo de Superficies</h1>
+    <p>Se agrega <b>id</b> cuadrado y triangulo para ver los resultados.</p>
+
+    <p id="cuadrado"></p>
+    <p id="triangulo"></p>
+    <script>
+        // --- CUADRADO ---
+        // asignamos un valor 
+       let ladoCuadrado = 5; 
+
+        // (area = Lado * Lado)
+        let areaCuadrado = ladoCuadrado * ladoCuadrado;
+
+        // Mostraremos el resultado a través de console.log
+        console.log(`La superficie del cuadrado es: ${areaCuadrado}`);
+        
+        // Mostrar en pantalla
+        document.getElementById("cuadrado").innerHTML =
+            `La superficie del cuadrado es: ${areaCuadrado}`;
+
+
+        // --- TRIÁNGULO RECTÁNGULO ---
+        // Asignamos valores fijos a la base y a la altura
+        let baseTriangulo = 6;
+        let alturaTriangulo = 4;
+
+        // area = (Base * Altura) / 2
+        let areaTriangulo = (baseTriangulo * alturaTriangulo) / 2;
+
+        // Mostraremos el resultado a través de console.log
+        console.log(`La superficie del triángulo es: ${areaTriangulo}`);
+
+        // Mostrar en pantalla
+        document.getElementById("triangulo").innerHTML =
+            `La superficie del triángulo es: ${areaTriangulo}`;
+
+    </script>
+</body>
+</html>
